@@ -1,0 +1,24 @@
+{
+  "normalization_scope": "per_case",
+  "case-id": "25235928502",
+  "case": {
+    "items": [
+      {
+        "sentiment": "Shock", // The general sentiment measured
+        "trigger_text": "The service auto-renewed at triple the price.", // The text which 'FIRST' triggered the emotion which represents the emotionaTrigger
+        "score": 0.78, // The actual computed weight without normalization
+        "normalized_weight": 0.6, // 0.78+0.52=1.3; 0.78/1.3 = 0.6. Use this to compute and see how relevant the emotion is.
+        "exchange_id": "case-9001#turn-3", // Where in the conversation the trigger_text is seen
+        "first_seen_at": "2025-10-24T12:01:02Z" //  Where is the conversation trigger is seen first so we can keep chronological order.
+      },
+      {
+        "sentiment": "Embarrassment",
+        "trigger_text": "I demoed to leadership and it failed in front of them.",
+        "score": 0.52,
+        "normalized_weight": 0.4,
+        "exchange_id": "case-9001#turn-4",
+        "first_seen_at": "2025-10-24T12:03:55Z"
+      }
+    ]
+  }
+}
